@@ -27,9 +27,15 @@ Use a friendly name with the email address. For example,
 
     Consumer Financial Protection Bureau <complaint-hotline@consumerfinance.gov>
 
+There may be situations when there is a need to be more specific about the sender, such as addressing recipients at institutions or other external agencies.
+
+    CFPB Extranet Support <extranet-support@consumerfinance.gov>
+
+The from field should generally correspond to the signature line, described below.
+
 ### Subject
 
-The subject should clearly indicate the reason for the message. Don’t duplicate information in subject that has already been communicated in the “From” field.
+The subject should clearly indicate the reason for the message. Don’t duplicate information in the subject that has already been communicated in the “From” field.
 
 For example,
 
