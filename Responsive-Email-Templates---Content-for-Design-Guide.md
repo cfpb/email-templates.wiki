@@ -24,11 +24,11 @@ No one likes getting a message from `no-reply@agency.gov`. Make it easy for reci
 
 Use a friendly name with the email address. For example, 
 
-    Consumer Financial Protection Bureau <complaint-hotline@consumerfinance.gov>
+> Consumer Financial Protection Bureau <complaint-hotline@consumerfinance.gov>
 
 There may be situations when you need to be more specific about the sender, such as addressing recipients at institutions or other external agencies.
 
-    CFPB Extranet Support <extranet-support@consumerfinance.gov>
+> CFPB Extranet Support <extranet-support@consumerfinance.gov>
 
 The from field should generally correspond to the signature line, described below.
 
